@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#223b2e">
+<title>湘雰的綠意｜風來，花開</title>
+<link rel="stylesheet" href="style.css">
+<script src="garden.js" defer></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#home">✦ 湘雰的綠意</a><nav aria-label="主導覽"><a href="#film">看影片</a><a href="#game">陽台日記</a></nav></header>
+<main id="home">
+<section class="hero" id="film" aria-labelledby="title">
+  <div class="hero-copy"><p class="eyebrow">台中・一座真實的陽台</p><h1 id="title">風來，<br><em>花開</em></h1><p class="intro">城市之上，有一小片綠意。<br>在風和光之間，替一盆植物找個家。</p><a class="primary" href="#game">去種第一盆 <span aria-hidden="true">↘</span></a></div>
+  <figure class="film"><div class="film-frame"><video controls playsinline preload="metadata" poster="assets/poster.jpg" aria-label="湘雰的綠意，陽台植物實拍"><source src="assets/balcony.mp4" type="video/mp4"></video></div><figcaption><span>湘雰的綠意</span><span>陽台實拍 · 30 秒</span></figcaption></figure>
+</section>
+<section id="game" class="game" aria-labelledby="game-title">
+  <div class="section-head"><div><p class="eyebrow">種植遊戲</p><h2 id="game-title">十五樓陽台日記</h2></div><div id="day" class="day"></div></div>
+  <p class="game-intro">選一個盆位，播種或種小苗。照著天氣照顧三盆，最後把養成的陽台做成明信片。</p>
+  <div class="game-grid">
+    <div class="board" aria-label="三個陽台盆位">
+      <img src="assets/garden.jpg" alt="陽台的樹冠、欄杆和種植區">
+      <div class="board-shade"></div>
+      <button class="spot rail" data-zone="0" type="button"></button>
+      <button class="spot tree" data-zone="1" type="button"></button>
+      <button class="spot inside" data-zone="2" type="button"></button>
+    </div>
+    <div class="desk" id="care-desk">
+      <div class="zone-controls" aria-label="切換盆位">
+        <button type="button" data-desk-zone="0">欄杆邊</button>
+        <button type="button" data-desk-zone="1">樹影下</button>
+        <button type="button" data-desk-zone="2">內側角落</button>
+      </div>
+      <div class="weather" id="weather"></div>
+      <p id="goal" class="goal"></p>
+      <div id="panel"></div>
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <div class="actions"><button type="button" id="advance" class="primary">觀察兩天後 <span aria-hidden="true">→</span></button><button type="button" id="postcard" class="outline">做陽台明信片</button></div>
+    </div>
+  </div>
+  <dialog id="card-preview" aria-labelledby="card-title">
+    <h3 id="card-title">我的陽台明信片</h3>
+    <canvas id="card-art" role="img" aria-label="陽台明信片預覽"></canvas>
+    <div class="choices"><a id="card-download" class="primary" download="風來花開_陽台明信片.png">下載圖片</a><form method="dialog"><button class="outline">回陽台</button></form></div>
+  </dialog>
+  <div class="game-foot"><p>遊戲簡化了光照與澆水條件；真實陽台請以當天風況和盆土為準。</p><button type="button" id="reset" class="plain">重新開始</button></div>
+</section>
+</main>
+<footer class="bottom">湘雰的綠意 <span>風來，花開</span></footer>
+</body>
+</html>
